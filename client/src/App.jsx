@@ -9,7 +9,7 @@ function App() {
 
   const getRecommendation = async () => {
     const res = await axios.post(
-      "http://localhost:5000/recommend",
+      `${import.meta.env.VITE_API_URL}/recommend`,
       {
         prompt: input,
       }
